@@ -1,12 +1,9 @@
 
 
 ## 전세진
-| 책 제목 | 챕터 | 소챕터 | 
-|:-:|:-|:-|
-|Effective Java|1장 - 들어가기||
-||2장 - 객체 생성과 파괴|[item 1: 생성자 대신 정적 팩터리 메서드를 고려하라](https://github.com/NineDegis/with-me/wiki/%5B1%EC%9E%A5%5D-%EB%93%A4%EC%96%B4%EA%B0%80%EA%B8%B0)|
-||2장 - 객체 생성과 파괴|item 2: 생성자에 매개변수가 많다면 빌더를 고려하라|
-||2장 - 객체 생성과 파괴|item 3: private 생성자나 열거 타입으로 싱글턴임을 보증하라|
-||2장 - 객체 생성과 파괴|item 4: 인스턴스화를 막으려거든 private 생성자를 사용하라|
+| 책 제목 | 챕터 |
+|:-:|:-|
+|Effective Java|1장 - 들어가기|
+||[[2장] 객체 생성과 파괴](https://github.com/NineDegis/with-me/wiki/%5B1%EC%9E%A5%5D-%EB%93%A4%EC%96%B4%EA%B0%80%EA%B8%B0)|
 
 ## 우용하
