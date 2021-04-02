@@ -1,6 +1,6 @@
 ### 바로 가기
-- [전세진]()
-- [우용하]()
+- [전세진](https://github.com/NineDegis/with-me/wiki#전세진)
+- [우용하](https://github.com/NineDegis/with-me/wiki#우용하)
 
 ## 전세진
 | 책 제목 | 챕터 |
